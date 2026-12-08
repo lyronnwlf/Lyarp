@@ -1,0 +1,5 @@
+# Build output: the packed single-file launcher (170 MB) and its staging folders.
+dist/
+stage-*/
+source/target/
+*.part
